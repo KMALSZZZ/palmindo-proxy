@@ -1,0 +1,12 @@
+{
+  "name": "palmindo-proxy",
+  "version": "1.0.0",
+  "description": "CORS Proxy for Palmindo Portal → Odoo",
+  "main": "proxy.js",
+  "scripts": {
+    "start": "node proxy.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
